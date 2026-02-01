@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Evaluating Algebraic Expressions | Mam Zack’s Class</title>
+<style>
+body{margin:0;font-family:Segoe UI,Arial;background:#f4f7fb;line-height:1.6}
+header{text-align:center;background:#2f6f6b;color:#fff;padding:20px}
+header img{max-width:100%;border-radius:16px;margin-bottom:15px}
+section{max-width:1150px;margin:25px auto;background:#fff;padding:25px;border-radius:14px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+h2{color:#2f6f6b}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px}
+.menu button{padding:18px;font-size:16px;font-weight:bold;border:none;border-radius:10px;background:#2f6f6b;color:#fff;cursor:pointer}
+.menu button:hover{background:#244f4c}
+.box{background:#eef6f5;border-left:6px solid #2f6f6b;padding:18px;border-radius:8px;margin:18px 0}
+input{width:90px;padding:6px;margin:5px}
+button.eval{background:#2f6f6b;color:#fff;border:none;padding:8px 16px;border-radius:6px;cursor:pointer}
+button.eval:hover{background:#244f4c}
+.result{margin-top:8px;font-weight:bold;color:#1f4f4c}
+.back{margin-top:20px;background:#888}
+.back:hover{background:#666}
+.hidden{display:none}
+footer{text-align:center;background:#1f4f4c;color:#fff;padding:20px;margin-top:30px}
+</style>
+</head>
+<body>
+
+<header>
+<img src="Welcome1.jpg" alt="Welcome to Mam Zack’s Class">
+<h1>Evaluating Algebraic Expressions</h1>
+<p>ACNTS MATHatag Explorers | Click a section to <strong>BEGIN</strong?</p>
+</header>
+
+<section id="home">
+<h2>Lesson Sections</h2>
+<div class="menu">
+<button onclick="openSec('A')">A. Objectives</button>
+<button onclick="openSec('B')">B. Review</button>
+<button onclick="openSec('C')">C. Motivation</button>
+<button onclick="openSec('D')">D. Examples</button>
+<button onclick="openSec('E')">E. Practice #1</button>
+<button onclick="openSec('F')">F. Practice #2</button>
+<button onclick="openSec('G')">G. Mastery</button>
+<button onclick="openSec('H')">H. Real-Life Application</button>
+<button onclick="openSec('I')">I. Generalization</button>
+</div>
+</section>
+
+<section id="A" class="hidden"><h2>A. Learning Competencies / Objectives</h2><ul><li>Evaluate algebraic expressions by substitution.</li><li>Apply order of operations.</li><li>Solve real-life problems using algebra.</li></ul><button class="back" onclick="goHome()">⬅ Back</button></section>
+
+<section id="B" class="hidden"><h2>B. Review of Previous Lesson</h2>
+<p>You previously learned:</p>
+<ul>
+<li><strong style="color:red">CONSTANT</strong> - is a symbol that have a fixed value and do not change.</li>
+<li><strong style="color:red">VARIABLE</strong> - is a symbol, usually letters, which represents a value or a number.</li>
+<li><strong style="color:red">TERM</strong> - is a symbol, usually a letter, used to represent any unknown number.</li>
+<li><strong style="color:red">EXPONENT</strong> - is small number written to the right of slightly above another number or letter to indicate how many times the letter or number is used as a factor.</li>
+<li><strong style="color:red">ALGEBRAIC EXPRESSION</strong> - is any combination of one or more constants and variables along with at least one mathematical operation.</li>.</p><button class="back" onclick="goHome()">⬅ Back</button></section>
+
+<section id="C" class="hidden"><h2>C. Motivation Question</h2><div class="box">If one notebook costs ₱x, how much will 5 notebooks cost?</p>
+<p>This lesson will help you answer questions like this easily using algebra.</p></div><button class="back" onclick="goHome()">⬅ Back</button></section>
+
+<section id="D" class="hidden"><h2>D. Presenting Examples</h2><div class="box">Evaluate 3x + 4 when x = 6 → substitute the value of x: 3<strong style="color:red">(6)</strong> + 4 = <strong style="color:blue">22</strong></div><div class="box">Evaluate 2a − 5 when a = 10 → substitute the value of a: 2<strong style="color:red">(10)</strong> - 5 = <strong style="color:blue">15</strong></div><button class="back" onclick="goHome()">⬅ Back</button></section>
+
+<section id="E" class="hidden"><h2>E. Practice #1</h2>
+<div class="box">3x+7 when x=<input id="e1"><button class="eval" onclick="calc('e1','er1',v=>3*v+7)">Evaluate</button><div id="er1" class="result"></div></div>
+<div class="box">5a−2 when a=<input id="e2"><button class="eval" onclick="calc('e2','er2',v=>5*v-2)">Evaluate</button><div id="er2" class="result"></div></div>
+<div class="box">4y² when y=<input id="e3"><button class="eval" onclick="calc('e3','er3',v=>4*v*v)">Evaluate</button><div id="er3" class="result"></div></div>
+<button class="back" onclick="goHome()">⬅ Back</button></section>
+
+<section id="F" class="hidden"><h2>F. Practice #2</h2>
+<div class="box">2x+9 when x=<input id="f1"><button class="eval" onclick="calc('f1','fr1',v=>2*v+9)">Evaluate</button><div id="fr1" class="result"></div></div>
+<div class="box">6−n when n=<input id="f2"><button class="eval" onclick="calc('f2','fr2',v=>6-v)">Evaluate</button><div id="fr2" class="result"></div></div>
+<div class="box">3m² when m=<input id="f3"><button class="eval" onclick="calc('f3','fr3',v=>3*v*v)">Evaluate</button><div id="fr3" class="result"></div></div>
+<button class="back" onclick="goHome()">⬅ Back</button></section>
+
+<section id="G" class="hidden"><h2>G. Developing Mastery</h2>
+<div class="box">1) x+8 when x=<input id="g1"><button class="eval" onclick="calc('g1','gr1',v=>v+8)">Check</button><div id="gr1" class="result"></div></div>
+<div class="box">2) 4x when x=<input id="g2"><button class="eval" onclick="calc('g2','gr2',v=>4*v)">Check</button><div id="gr2" class="result"></div></div>
+<div class="box">3) 10−y when y=<input id="g3"><button class="eval" onclick="calc('g3','gr3',v=>10-v)">Check</button><div id="gr3" class="result"></div></div>
+<div class="box">4) 2a² when a=<input id="g4"><button class="eval" onclick="calc('g4','gr4',v=>2*v*v)">Check</button><div id="gr4" class="result"></div></div>
+<div class="box">5) 3x+5 when x=<input id="g5"><button class="eval" onclick="calc('g5','gr5',v=>3*v+5)">Check</button><div id="gr5" class="result"></div></div>
+<div class="box">6) 5n+1 when n=<input id="g6"><button class="eval" onclick="calc('g6','gr6',v=>5*v+1)">Check</button><div id="gr6" class="result"></div></div>
+<div class="box">7) 12−3x when x=<input id="g7"><button class="eval" onclick="calc('g7','gr7',v=>12-3*v)">Check</button><div id="gr7" class="result"></div></div>
+<div class="box">8) 7y-5 when y=<input id="g8"><button class="eval" onclick="calc('g8','gr8',v=>7*v-5)">Check</button><div id="gr8" class="result"></div></div>
+<div class="box">9) x² when x=<input id="g9"><button class="eval" onclick="calc('g9','gr9',v=>v*v)">Check</button><div id="gr9" class="result"></div></div>
+<div class="box">10) n-20 when n=<input id="g10"><button class="eval" onclick="calc('g10','gr10',v=>v-20)">Check</button><div id="gr10" class="result"></div></div>
+<button class="back" onclick="goHome()">⬅ Back</button></section>
+
+<section id="H" class="hidden"><h2>H. Real-Life Application Examples</h2>
+<div class="box">A ride costs ₱x. Cost of 4 rides if x=<input id="h1"><button class="eval" onclick="calc('h1','hr1',v=>4*v,'₱')">Solve</button><div id="hr1" class="result"></div></div>
+<div class="box">Electricity rate is ₱x per hour. Cost for 6 hours if x=<input id="h2"><button class="eval" onclick="calc('h2','hr2',v=>6*v,'₱')">Solve</button><div id="hr2" class="result"></div></div>
+<div class="box">Each page takes x minutes. Time for 8 pages if x=<input id="h3"><button class="eval" onclick="calc('h3','hr3',v=>8*v)">Solve</button><div id="hr3" class="result"></div></div>
+<div class="box">Each pen costs ₱x. Cost of 6 pens if x=<input id="h4"><button class="eval" onclick="calc('h4','hr4',v=>6*v,'₱')">Solve</button><div id="hr4" class="result"></div></div>
+<div class="box">Jeepney fare is ₱x. Fare for 3 rides if x=<input id="h5"><button class="eval" onclick="calc('h5','hr5',v=>3*v,'₱')">Solve</button><div id="hr5" class="result"></div></div>
+<button class="back" onclick="goHome()">⬅ Back</button></section>
+
+<section id="I" class="hidden"><h2>I. Generalization</h2><p><strong <strong style="color:red">EVALUATING AN ALGEBRAIC EXPRESSION</strong> means substituting or replacing the variable with a given value and simplifying using the order of operations. This skill helps us solve everyday problems involving unknown quantities.</p><button class="back" onclick="goHome()">⬅ Back</button></section>
+
+<footer>© 2026 ACNTS MATHatag Explorers | Learning Algebra with Confidence ~ <strong>Mam Zack</strong></footer>
+
+<script>
+function openSec(id){document.getElementById('home').classList.add('hidden');document.querySelectorAll('section').forEach(s=>{if(s.id===id)s.classList.remove('hidden')})}
+function goHome(){document.querySelectorAll('section').forEach(s=>s.classList.add('hidden'));document.getElementById('home').classList.remove('hidden')}
+function calc(inp,out,fn,p=''){let v=Number(document.getElementById(inp).value);document.getElementById(out).innerText='Answer: '+p+fn(v)}
+</script>
+
+</body>
+</html>
